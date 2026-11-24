@@ -48,6 +48,8 @@ class Personalizer:
             return "advokatskih kancelarija" if lang == "sr" else "law firms"
         if any(w in text for w in ("hotel", "resort", "smestaj", "smeštaj", "prenocist", "apartman", "vila", "wellness", "spa", "apartmani", "accommodation")):
             return "hotela i smeštajnih objekata" if lang == "sr" else "hotels and accommodation"
+        if any(w in text for w in ("event", "proslav", "sala", "svadb", "wedding", "venue", "proslave")):
+            return "event centara i sala za proslave" if lang == "sr" else "event centers and celebration venues"
         if any(w in text for w in ("nekretnin", "estate", "property", "stanov", "real estate", "agencija za nekretnine", "novogradn")):
             return "agencija za nekretnine i investitora" if lang == "sr" else "estate agencies"
         if any(w in text for w in ("montazn", "brvnar", "kuce", "gradjev", "drvenekuce", "home builder", "construction", "renovation", "roofing")):
@@ -196,9 +198,9 @@ class Personalizer:
                 subject = "Kratka sugestija za vaš sajt"
 
             is_studio = any(w in biz_type for w in ("studij", "dizajn", "arhitekt"))
-            is_hotel = any(w in biz_type for w in ("hotel", "smeštaj", "smestaj", "objekat"))
+            is_hotel = any(w in biz_type for w in ("hotel", "smeštaj", "smestaj", "objekat", "event", "proslav", "sala"))
             target_entity = "vašeg studija" if is_studio else ("vašeg objekta" if is_hotel else "vaše firme")
-            showcase_item = "projekte" if is_studio else ("smeštaj i sadržaje" if is_hotel else "ponudu i usluge")
+            showcase_item = "projekte" if is_studio else ("prostor i ponudu" if "event" in biz_type else ("smeštaj i sadržaje" if is_hotel else "ponudu i usluge"))
 
             p1 = (
                 f"Pogledao sam sajt {target_entity} i primetio nekoliko stvari koje bi mogle da se unaprede, "

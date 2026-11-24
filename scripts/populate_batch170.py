@@ -102,7 +102,8 @@ for lead in leads:
         "variant": lead["variant"],
         "ab_variant": lead["ab_variant"],
         "subject": subj,
-        "message": msg
+        "message": msg,
+        "status": "ready"
     })
 
 queue_path = os.path.join("data", "outreach_queue.csv")
@@ -111,7 +112,7 @@ os.makedirs(os.path.dirname(queue_path), exist_ok=True)
 fieldnames = [
     "company", "url", "email", "contact_name", "first_name", "role",
     "lighthouse_score", "lcp_ms", "tbt_ms", "query", "variant",
-    "ab_variant", "subject", "message"
+    "ab_variant", "subject", "message", "status"
 ]
 
 with open(queue_path, "w", newline="", encoding="utf-8") as f:

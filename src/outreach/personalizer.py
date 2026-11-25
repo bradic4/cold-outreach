@@ -12,7 +12,7 @@ class Personalizer:
         if explicit in ("en", "eng"):
             return "en"
         query = str(row.get("query") or "").lower()
-        if any(w in query for w in ("srbij", "beograd", "novi sad", "nis", "zlatibor", "stanov", "kuc", "ordinacij", "hirurgij", "apartman", "divcibare", "tara", "kopaonik", "smestaj", "smeštaj", "banja", "vrnjacka", "sokobanja", "sabac", "valjevo", "kragujevac", "subotica", "pancevo", "zrenjanin", "kraljevo", "uzice", "stara planina", "srebrno", "sombor", "cacak", "jagodina", "leskovac", "pozarevac", "krusevac", "kruševac", "poliklinik", "svadb", "proslav")):
+        if any(w in query for w in ("srbij", "beograd", "novi sad", "nis", "zlatibor", "stanov", "kuc", "ordinacij", "hirurgij", "apartman", "divcibare", "tara", "kopaonik", "smestaj", "smeštaj", "banja", "vrnjacka", "sokobanja", "sabac", "valjevo", "kragujevac", "subotica", "pancevo", "zrenjanin", "kraljevo", "uzice", "stara planina", "srebrno", "sombor", "cacak", "jagodina", "leskovac", "pozarevac", "krusevac", "kruševac", "poliklinik", "svadb", "proslav", "zajecar", "vranje", "pirot", "sremska", "ruma", "kikinda", "bor", "kuhinj", "namestaj")):
             return "sr"
         url = (row.get("url") or "").lower()
         domain = url.split("//")[-1].split("/")[0].replace("www.", "")

@@ -48,6 +48,7 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument("--queue", default=os.path.join(ROOT_DIR, "data", "outreach_queue.csv"))
     p.add_argument("--yes", action="store_true", help="Automatically approve ready leads in queue")
+    p.add_argument("--delay", type=float, default=25.0, help="Delay in seconds between sent emails")
     args = p.parse_args()
     rows = load_queue(args.queue)
     creds = get_email_credentials()
@@ -172,7 +173,9 @@ def main():
                     raise first_err
             row["status"] = "sent"
             print("Sent.")
-            time.sleep(4)
+            if args.delay > 0:
+                print(f"Waiting {args.delay}s before next email...")
+                time.sleep(args.delay)
             sent_today += 1
             if "senders" not in stats:
                 stats["senders"] = {}

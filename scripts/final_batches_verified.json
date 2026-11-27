@@ -1,0 +1,79 @@
+[
+  {
+    "company": "Poliklinika Selecta",
+    "url": "https://poliklinikaselecta.rs",
+    "email": "info@poliklinikaselecta.rs",
+    "city": "Novi Sad",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Poliklinika Family Medica",
+    "url": "https://familymedica.rs",
+    "email": "office@familymedica.rs",
+    "city": "Novi Sad",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Poliklinika Galetić",
+    "url": "https://drgaletic.rs",
+    "email": "poliklinikagaletic@gmail.com",
+    "city": "Novi Sad",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Poliklinika Dr Raketić",
+    "url": "https://dr-raketic.rs",
+    "email": "poliklinika@dr-raketic.rs",
+    "city": "Beograd",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Imedic Poliklinika",
+    "url": "https://imedic.rs",
+    "email": "imedic.rs@gmail.com",
+    "city": "Beograd",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Moja Poliklinika",
+    "url": "https://mojapoliklinika.rs",
+    "email": "info@mojapoliklinika.rs",
+    "city": "Beograd",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Tipo Enterijeri",
+    "url": "https://namestaj-po-meri.rs",
+    "email": "milinkovic2709@gmail.com",
+    "city": "Batajnica",
+    "niche": "namestaj"
+  },
+  {
+    "company": "Ljubomir Poštić Nameštaj",
+    "url": "https://izradanamestajabeograd.rs",
+    "email": "ljubomirpostic@gmail.com",
+    "city": "Inđija",
+    "niche": "namestaj"
+  },
+  {
+    "company": "Svečana Sala NERA",
+    "url": "https://salazasvadbu.rs",
+    "email": "nerabeograd@gmail.com",
+    "city": "Beograd",
+    "niche": "sala za svadbe"
+  },
+  {
+    "company": "Prostori za Proslave Beograd",
+    "url": "https://prostorizaproslave.rs",
+    "email": "prostorizaproslave@gmail.com",
+    "city": "Beograd",
+    "niche": "sala za svadbe"
+  },
+  {
+    "company": "Svečana Sala Mali Vikend",
+    "url": "https://svecanesale.rs",
+    "email": "marinkovicigor@yahoo.com",
+    "city": "Beograd",
+    "niche": "sala za svadbe"
+  }
+]

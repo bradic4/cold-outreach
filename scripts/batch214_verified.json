@@ -1,0 +1,37 @@
+[
+  {
+    "company": "Park Poliklinika",
+    "url": "https://parkpoliklinika.rs",
+    "email": "info@parkpoliklinika.rs",
+    "city": "Čačak",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Poliklinika Materna",
+    "url": "https://materna.rs",
+    "email": "ordinacija@materna.rs",
+    "city": "Čačak",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Restoran Porta Crveni Pevac",
+    "url": "https://portacrvenipevac.rs",
+    "email": "rezervacije@portacrvenipevac.rs",
+    "city": "Niš",
+    "niche": "restoran za proslave"
+  },
+  {
+    "company": "Restoran Stambolijski",
+    "url": "https://restoranstambolijski.rs",
+    "email": "info@restoranstambolijski.rs",
+    "city": "Niš",
+    "niche": "restoran za proslave"
+  },
+  {
+    "company": "Gostiona Gurinović",
+    "url": "https://visitsubotica.rs",
+    "email": "gurinovic@mts.rs",
+    "city": "Subotica",
+    "niche": "restoran za proslave"
+  }
+]

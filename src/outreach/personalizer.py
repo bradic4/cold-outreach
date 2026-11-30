@@ -133,8 +133,14 @@ class Personalizer:
     @staticmethod
     def signature(sender, lang: str = "en"):
         lines = []
-        lines.append("Pozdrav," if lang == "sr" else "Best,")
-        lines.append(sender["full_name"])
+        if lang == "sr":
+            lines.append("Srdačan pozdrav,")
+            lines.append(sender["full_name"])
+            lines.append("Konsultant za web rešenja i automatizaciju")
+        else:
+            lines.append("Best regards,")
+            lines.append(sender["full_name"])
+            lines.append("Web Performance & Process Automation Consultant")
         portfolio = sender.get("portfolio_url", "").strip().replace("https://", "").replace("http://", "").rstrip("/")
         if portfolio:
             lines.append(portfolio)
@@ -184,38 +190,108 @@ class Personalizer:
         sec_str_sr = sec_str.replace(".", ",")
 
         if lang == "sr":
-            greeting = f"Zdravo {first_name}," if first_name else "Zdravo,"
+            # Formal B2B address
+            greeting = "Poštovani,"
 
-            # A/B testing on subject line
             ab_variant = (row.get("ab_variant") or "").upper().strip()
             if ab_variant not in ("A", "B"):
                 key = str(row.get("email") or row.get("url") or "")
                 ab_variant = "A" if (sum(ord(c) for c in key) % 2 == 0) else "B"
 
-            if ab_variant == "A":
-                subject = f"Prezentacija za {company} - curenje konverzija i posetilaca na sajtu"
-            else:
-                subject = "Kratka sugestija za vaš sajt"
-
+            # Determine business category indicators (check both Latin with and without diacritics)
+            is_clinic = any(w in biz_type for w in ("klinik", "ordinacij", "dental", "stomatolog", "hirurg", "medic", "bolnic", "zdravlj"))
+            is_venue = any(w in biz_type for w in ("event", "proslav", "sala", "svadb", "restoran", "ugostitelj"))
+            is_furniture = any(w in biz_type for w in ("nameštaj", "namestaj", "kuhinj", "stolarij", "enterijer", "woodcraft", "joinery", "plakar", "mebl"))
             is_studio = any(w in biz_type for w in ("studij", "dizajn", "arhitekt"))
-            is_hotel = any(w in biz_type for w in ("hotel", "smeštaj", "smestaj", "objekat", "event", "proslav", "sala"))
-            target_entity = "vašeg studija" if is_studio else ("vašeg objekta" if is_hotel else "vaše firme")
-            showcase_item = "projekte" if is_studio else ("prostor i ponudu" if "event" in biz_type else ("smeštaj i sadržaje" if is_hotel else "ponudu i usluge"))
 
-            p1 = (
-                f"Pogledao sam sajt {target_entity} i primetio nekoliko stvari koje bi mogle da se unaprede, "
-                "posebno kada ga potencijalni klijenti otvaraju sa telefona."
-            )
-            p2 = (
-                f"Kod {biz_type} sajt često predstavlja prvi kontakt sa budućim klijentom. "
-                f"Zato je važno da brzo prikaže {showcase_item} i omogući posetiocima da lako stupe u kontakt."
-            )
-            p3 = (
-                "Bavim se optimizacijom web sajtova i imam nekoliko konkretnih predloga kako biste mogli da poboljšate korisničko iskustvo i povećate šanse za nove upite.\n\n"
-                "Mogu da vam pošaljem kratku besplatnu analizu sa 3 stvari koje bih prvo promenio.\n\n"
-                "Da li biste želeli da je pogledate?"
-            )
-            paragraphs = [greeting, p1, p2, p3, cls.signature(sender, lang="sr")]
+            if ab_variant == "A":
+                # Grana A: Optimizacija veb-sajta i mobilnih konverzija (poslovni nivo)
+                subject = f"Kratka analiza korisničkog iskustva na mobilnim uređajima – {company}"
+
+                if is_clinic:
+                    target_entity = "Vaše ustanove"
+                elif is_venue:
+                    target_entity = "Vašeg objekta"
+                elif is_studio:
+                    target_entity = "Vašeg studija"
+                else:
+                    target_entity = "Vaše firme"
+
+                p1 = (
+                    f"Pregledao sam veb-prezentaciju {target_entity} sa mobilnog uređaja i uočio nekoliko tehničkih faktora "
+                    "koji utiču na brzinu učitavanja i lakoću stupanja u kontakt sa novim klijentima."
+                )
+                p2 = (
+                    "Kako preko 70% poseta u Vašoj delatnosti danas dolazi sa telefona, stabilnost i brzina mobilnog prikaza "
+                    "direktno utiču na odluku posetioca da li će ostati na sajtu ili potražiti drugu opciju."
+                )
+                p3 = (
+                    "Kao inženjer usmeren na performanse i konverzije veb-sajtova, pripremio sam sažet, neobavezujući izveštaj "
+                    "sa tri prioritetne tačke čijim bi se prilagođavanjem značajno unapredio odziv sajta i povećao broj dolaznih upita.\n\n"
+                    "Da li biste želeli da Vam prosledim analizu na uvid?"
+                )
+                paragraphs = [greeting, p1, p2, p3, cls.signature(sender, lang="sr")]
+
+            else:
+                # Grana B: 24/7 Digitalni Asistent & Automatizacija Upita (prilagođeno niši)
+                if is_clinic:
+                    subject = f"Upit u vezi sa automatizacijom prijema pacijenata – {company}"
+                    p1 = "Obraćam Vam se povodom analize digitalnog prijema pacijenata na sajtu Vaše ustanove."
+                    p2 = (
+                        "U privatnoj praksi značajan procenat poseta dešava se u večernjim časovima i tokom vikenda, kada recepcija ne radi. "
+                        "Ukoliko pacijent u tom trenutku ne dobije brzu informaciju o traženom pregledu i mogućnosti zakazivanja, "
+                        "najčešće se opredeljuje za ustanovu koja mu odmah pruži odgovor."
+                    )
+                    p3 = (
+                        "Razvijam interaktivne digitalne asistente za medicinske ustanove (integrisane na sajtu i WhatsApp platformi) "
+                        "koji 24/7 odgovaraju na upite pacijenata, pružaju preliminarne informacije o uslugama i omogućavaju direktno evidentiranje zahteva za termin.\n\n"
+                        "Pripremio sam kratak video-prikaz (trajanja oko dva minuta) koji demonstrira rad ovog sistema na primeru privatne specijalističke prakse.\n\n"
+                        "Ukoliko smatrate da bi ovo moglo doprineti efikasnosti Vašeg prijema i rasterećenju osoblja, rado bih Vam prosledio materijal na uvid."
+                    )
+                elif is_venue:
+                    subject = f"Predlog za unapređenje obrade upita za proslave – {company}"
+                    p1 = (
+                        "Prilikom planiranja venčanja i poslovnih događaja, brzina prvog odgovora na upit često predstavlja ključni faktor "
+                        "pri donošenju odluke o izboru prostora. Kada klijenti pošalju upit van radnog vremena menadžmenta, "
+                        "svako čekanje na povratnu informaciju povećava rizik od prelaska kod konkurencije."
+                    )
+                    p2 = (
+                        "Za potrebe svečanih sala i event centara implementiram automatizovane asistente za rezervacije "
+                        "koji posetiocima sajta u realnom vremenu prezentuju kapacitete i okvirne opcije menija, te odmah zakazuju termin za lični obilazak objekta. "
+                        "Time se menadžment rasterećuje ponavljajućih telefonskih upita, a klijent odmah dobija profesionalnu uslugu."
+                    )
+                    p3 = "Da li biste bili otvoreni da Vam prosledim kratak, neobavezujući video-prikaz kako ovaj sistem funkcioniše u praksi?"
+                elif is_furniture:
+                    subject = f"Sistem za kvalifikaciju kupaca i brže formiranje ponuda – {company}"
+                    p1 = (
+                        "U industriji opremanja enterijera i izrade nameštaja po meri, jedan od najvećih operativnih izazova jeste vreme "
+                        "utrošeno na komunikaciju sa neadekvatno informisanim kupcima i ručnu izradu preliminarnih kalkulacija za projekte bez definisanog budžeta."
+                    )
+                    p2 = (
+                        "Za proizvođače nameštaja po meri razvijam digitalne konfiguratore upita. "
+                        "Rešenje omogućava posetiocu sajta da u nekoliko koraka precizira vrstu nameštaja, okvirne dimenzije i željene materijale, "
+                        "pri čemu Vaš tim dobija strukturisan i već kvalifikovan upit sa kontakt podacima."
+                    )
+                    p3 = (
+                        "Ukoliko želite, mogu Vam proslediti kratak primer funkcionalnog modela konfiguratora koji možete pogledati za dva minuta.\n\n"
+                        "Da li bi Vam odgovaralo da Vam pošaljem link?"
+                    )
+                else:
+                    subject = f"Predlog za automatizaciju obrade upita klijenata – {company}"
+                    p1 = (
+                        "Pregledao sam veb-prezentaciju Vaše firme i primetio da posetioci van radnog vremena "
+                        "nemaju način da odmah dobiju odgovore na osnovna pitanja i zakažu konsultacije ili sastanak."
+                    )
+                    p2 = (
+                        "Razvijam automatizovana rešenja i digitalne asistente koji u realnom vremenu komuniciraju sa posetiocima, "
+                        "kvalifikuju njihove zahteve i automatski prosleđuju kontakt podatke i zahteve Vašem timu."
+                    )
+                    p3 = (
+                        "Mogu Vam proslediti kratak dvominutni prikaz kako ovaj sistem funkcioniše u praksi i kako pomaže u privlačenju novih klijenata.\n\n"
+                        "Da li biste želeli da pogledate materijal?"
+                    )
+
+                paragraphs = [greeting, p1, p2, p3, cls.signature(sender, lang="sr")]
         else:
             greeting = f"Hi {first_name}," if first_name else "Hi,"
 

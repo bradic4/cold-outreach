@@ -1,0 +1,426 @@
+[
+  {
+    "company": "Specijalistička ordinacija InterMedicus Loznica",
+    "url": "https://intermedicus.rs",
+    "email": "intermedicusloznica@gmail.com",
+    "role": "Internistička ordinacija, kardiologija i dijagnostika Loznica",
+    "query": "internista kardiologija loznica intermedicus",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Maya Dental Office Novi Sad",
+    "url": "https://mayadental.rs",
+    "email": "maya.djordjevic@gmail.com",
+    "role": "Savremena stomatološka ordinacija Novi Sad",
+    "query": "stomatolog ordinacija novi sad maya dental",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Dental Med NS Novi Sad",
+    "url": "https://dentalmedns.rs",
+    "email": "drsonja@dentalmedns.rs",
+    "role": "Stomatološka ordinacija i estetska stomatologija Novi Sad",
+    "query": "stomatolog ordinacija novi sad dental med ns",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "S Dental Plus Zrenjanin",
+    "url": "https://sdentalplus.rs",
+    "email": "kontakt@sdentalplus.rs",
+    "role": "Moderna stomatološka ordinacija Zrenjanin",
+    "query": "stomatolog ordinacija zrenjanin s dental plus",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Ginekološka ordinacija Gala Medica Beograd",
+    "url": "https://galamedica.rs",
+    "email": "galamedica@gmail.com",
+    "role": "Ginekološko-akušerska ordinacija Banovo Brdo",
+    "query": "ginekolog ordinacija banovo brdo gala medica",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Ginekološka ordinacija Dea Donna Novi Beograd",
+    "url": "https://ordinacijadeadonna.rs",
+    "email": "ordinacijadeadonna@gmail.com",
+    "role": "Specijalistička ginekološka ordinacija Belville Novi Beograd",
+    "query": "ginekologija belville novi beograd dea donna",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Dermatološka ordinacija Kaladerm Beograd",
+    "url": "https://kaladerm.rs",
+    "email": "ordinacija@kaladerm.rs",
+    "role": "Specijalistička dermatološka ordinacija Filmski grad Beograd",
+    "query": "dermatolog dermatoloska ordinacija beograd kaladerm",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Kožno-venerična ordinacija Derma Beograd",
+    "url": "https://ordinacijaderma.rs",
+    "email": "info@ordinacijaderma.rs",
+    "role": "Dermatološka ordinacija Vlajkovićeva Beograd",
+    "query": "dermatolog ordinacija beograd derma",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Alfa Estetika Ordinacija Beograd",
+    "url": "https://alfaestetika.rs",
+    "email": "info@alfaestetika.rs",
+    "role": "Centar za estetsku medicinu i dermatologiju Novi Beograd",
+    "query": "estetska medicina dermatolog novi beograd alfa estetika",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Internistička ordinacija Nada Med Beograd",
+    "url": "https://ordinacijanada.rs",
+    "email": "ordinacijanada@gmail.com",
+    "role": "Specijalistička ordinacija interne medicine Banovo Brdo",
+    "query": "internista kardiologija banovo brdo nada med",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Cardiointerna Ordinacija Beograd",
+    "url": "https://cardiointerna.rs",
+    "email": "ordcardiointerna@gmail.com",
+    "role": "Specijalistička internistička ordinacija Vračar",
+    "query": "internista kardiolog vracar cardiointerna",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Experta Medica Ordinacija Beograd",
+    "url": "https://experta-medica.rs",
+    "email": "expmedica@gmail.com",
+    "role": "Specijalistička internistička i kardiološka ordinacija Beograd",
+    "query": "internista kardiolog beograd experta medica",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Konak i Sala Živojinović Valjevo",
+    "url": "https://vencanjavaljevo.rs",
+    "email": "restoranzivojinovic@gmail.com",
+    "role": "Svečana sala i konak za svadbe i proslave Valjevo",
+    "query": "sala za svadbe proslave vencanja valjevo zivojinovic",
+    "niche": "sala za svadbe"
+  },
+  {
+    "company": "Imperija M Svečana Sala Beograd",
+    "url": "https://imperijam.rs",
+    "email": "imperija.office@gmail.com",
+    "role": "Ekskluzivna svečana sala za venčanja i proslave Beograd",
+    "query": "sala za svadbe proslave vencanja beograd imperija m",
+    "niche": "sala za svadbe"
+  },
+  {
+    "company": "Royal Residence Čačak",
+    "url": "http://royalresidence.rs",
+    "email": "info@royalresidence.rs",
+    "role": "Luksuzni event centar i svečana sala za proslave Čačak",
+    "query": "event centar sala za svadbe cacak royal residence",
+    "niche": "sala za svadbe"
+  },
+  {
+    "company": "Lazin Salaš Novi Sad",
+    "url": "https://lazinsalas.com",
+    "email": "info@lazinsalas.com",
+    "role": "Tradicionalni restoran za proslave, svadbe i veselja Novi Sad",
+    "query": "restoran proslave vencanja novi sad lazin salas",
+    "niche": "sala za svadbe"
+  },
+  {
+    "company": "Etno kompleks Vrdnička kula",
+    "url": "https://etnoselo-vk.rs",
+    "email": "vencanje@etnoselo-vk.rs",
+    "role": "Ekskluzivne svečane sale i proslave venčanja Fruška gora",
+    "query": "sala za svadbe proslave vencanja vrdnicka kula fruska gora",
+    "niche": "sala za svadbe"
+  },
+  {
+    "company": "Dream Event Centar Voždovac",
+    "url": "https://dreamevent.rs",
+    "email": "info@dreamevent.rs",
+    "role": "Moderan event centar za svadbe i svečanosti Beograd",
+    "query": "event centar sala za svadbe vozdovac dream event",
+    "niche": "sala za svadbe"
+  },
+  {
+    "company": "Tesa Kuhinje Subotica",
+    "url": "https://tesa.rs",
+    "email": "godnics@tesa.rs",
+    "role": "Dizajn i izrada modernih kuhinja po meri Subotica",
+    "query": "kuhinje po meri enterijer subotica tesa",
+    "niche": "namestaj"
+  },
+  {
+    "company": "A3O Dizajn Beograd",
+    "url": "https://a3odizajn.rs",
+    "email": "office@a3odizajn.rs",
+    "role": "Izrada luksuznog nameštaja po meri, kuhinja i enterijera Beograd",
+    "query": "namestaj po meri kuhinje plakari beograd a3o dizajn",
+    "niche": "namestaj"
+  },
+  {
+    "company": "Drvoshop Plus Beograd",
+    "url": "https://drvoshopplus.rs",
+    "email": "office@drvoshopplus.rs",
+    "role": "Izrada nameštaja i kuhinja po meri od univera i medijapana Beograd",
+    "query": "kuhinje po meri univer medijapan beograd drvoshop plus",
+    "niche": "namestaj"
+  },
+  {
+    "company": "BN Dizajn Pančevo",
+    "url": "https://bndizajn.rs",
+    "email": "office@bndizajn.rs",
+    "role": "Pločasti materijali i izrada nameštaja po meri Pančevo",
+    "query": "namestaj po meri kuhinje pancevo bn dizajn",
+    "niche": "namestaj"
+  },
+  {
+    "company": "Dekor Zona Home Pančevo",
+    "url": "https://dekorzona.rs",
+    "email": "office@dekorzona.rs",
+    "role": "Izrada unikatnog nameštaja i kuhinja po meri Pančevo",
+    "query": "namestaj po meri enterijer pancevo dekor zona",
+    "niche": "namestaj"
+  },
+  {
+    "company": "Ivox Smederevo",
+    "url": "https://ivox.rs",
+    "email": "info@ivox.rs",
+    "role": "Pločasti materijali i projektovanje nameštaja po meri Smederevo",
+    "query": "namestaj po meri kuhinje smederevo ivox",
+    "niche": "namestaj"
+  },
+  {
+    "company": "Stolarija Čeko Smederevo",
+    "url": "https://stolarijaceko.rs",
+    "email": "cekostolarija@gmail.com",
+    "role": "Izrada kuhinja, plakara i nameštaja po meri Smederevo",
+    "query": "stolar kuhinje po meri plakari smederevo ceko",
+    "niche": "namestaj"
+  },
+  {
+    "company": "Enel Enterijer Požarevac",
+    "url": "https://enel.rs",
+    "email": "office@enel.rs",
+    "role": "Opremanje enterijera i izrada nameštaja po meri Požarevac",
+    "query": "namestaj po meri kuhinje enterijer pozarevac enel",
+    "niche": "namestaj"
+  },
+  {
+    "company": "Restoran Sorriso Club Čačak",
+    "url": "https://sorrisorestoran.rs",
+    "email": "restoransorrisocacak1@gmail.com",
+    "role": "Restoran i moderna sala za svečanosti i proslave Čačak",
+    "query": "restoran sala za proslave vencanja cacak sorriso club",
+    "niche": "sala za svadbe"
+  },
+  {
+    "company": "Hotel Siesta Užice",
+    "url": "https://hotelsiesta.rs",
+    "email": "office@hotelsiesta.rs",
+    "role": "Hotelski restoran i moderna banket sala za proslave Užice",
+    "query": "hotel restoran sala za proslave vencanja uzice siesta",
+    "niche": "sala za svadbe"
+  },
+  {
+    "company": "Hotel Albo Bor",
+    "url": "https://hotel-albo.rs",
+    "email": "office@hotel-albo.rs",
+    "role": "Svečana sala za venčanja i korporativne događaje Bor",
+    "query": "hotel sala za svadbe proslave vencanja bor albo",
+    "niche": "sala za svadbe"
+  },
+  {
+    "company": "Event Centar Nora Bor",
+    "url": "https://eventcentarnora.rs",
+    "email": "noraeventcentar@gmail.com",
+    "role": "Svečana dvorana za svadbe, krštenja i proslave Bor",
+    "query": "event centar sala za svadbe proslave bor nora",
+    "niche": "sala za svadbe"
+  },
+  {
+    "company": "Ginekološka ordinacija Harmony Zaječar",
+    "url": "https://harmony.co.rs",
+    "email": "harmonyzajecar@gmail.com",
+    "role": "Specijalistička ginekološko-akušerska ordinacija Zaječar",
+    "query": "ginekolog ordinacija ultrazvuk zajecar harmony",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Kostić Medik Zaječar",
+    "url": "https://kosticmedik.rs",
+    "email": "spec.ordinacija.kostic@gmail.com",
+    "role": "Specijalistička ordinacija fizikalne medicine i rehabilitacije Zaječar",
+    "query": "fizikalna medicina rehabilitacija zajecar kostic medik",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "MRI System Sombor",
+    "url": "https://mrisystem.rs",
+    "email": "sombor@mrisystem.rs",
+    "role": "Specijalistička radiološka dijagnostika i magnetna rezonanca Sombor",
+    "query": "magnetna rezonanca radiologija sombor mri system",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Oftalmologika Specijalistička Ordinacija Beograd",
+    "url": "https://oftalmologika.rs",
+    "email": "kontakt@oftalmologika.rs",
+    "role": "Specijalistička oftalmološka ordinacija i kabinet za vid Beograd",
+    "query": "oftalmolog pregled ociju beograd oftalmologika",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Specijalistička oftalmologija Dr Sandra Jovanović Novi Sad",
+    "url": "https://drsandrajovanovic.rs",
+    "email": "info@drsandrajovanovic.rs",
+    "role": "Specijalistička oftalmološka ordinacija i lasersko lečenje Novi Sad",
+    "query": "oftalmolog oci novi sad dr sandra jovanovic",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Očni centar Bjelica Novi Sad",
+    "url": "https://ocnicentarbjelica.rs",
+    "email": "info@ocnicentarbjelica.rs",
+    "role": "Savremeni oftamološki dijagnostički centar Novi Sad",
+    "query": "oftalmolog pregled ociju novi sad bjelica",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Stomatološka ordinacija Dr Rale Loznica",
+    "url": "https://dr-rale.rs",
+    "email": "ordinacija@dr-rale.rs",
+    "role": "Savremena stomatološka ordinacija i estetska stomatologija Loznica",
+    "query": "stomatolog zubar loznica dr rale",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Dental Duo Loznica",
+    "url": "https://dentalduo.rs",
+    "email": "dentalduolo@gmail.com",
+    "role": "Specijalistička stomatološka praksa Loznica",
+    "query": "stomatolog ordinacija loznica dental duo",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Maja Dental Care Čačak",
+    "url": "https://maja.rs",
+    "email": "office@maja.rs",
+    "role": "Savremeni centar za stomatologiju i negu zuba Čačak",
+    "query": "stomatolog zubar cacak maja dental care",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "ExtAzzA Svečana Sala Inđija",
+    "url": "https://extazza.rs",
+    "email": "rezervacije@extazza.rs",
+    "role": "Svečana sala i luksuzni restoran za venčanja i proslave Inđija",
+    "query": "sala za svadbe proslave vencanja indjija extazza",
+    "niche": "sala za svadbe"
+  },
+  {
+    "company": "IN Club Svečana Sala Inđija",
+    "url": "https://inclub.rs",
+    "email": "rezervacijeinclub@gmail.com",
+    "role": "Moderna svečana sala i event prostor Inđija",
+    "query": "sala za svadbe proslave indjija in club",
+    "niche": "sala za svadbe"
+  },
+  {
+    "company": "Garnet Event Centar Ruma",
+    "url": "https://garnetcentar.com",
+    "email": "office@garnetcentar.com",
+    "role": "Ekskluzivni event centar i svečana sala za proslave Ruma",
+    "query": "event centar sala za svadbe proslave ruma garnet",
+    "niche": "sala za svadbe"
+  },
+  {
+    "company": "Svečana sala Madonna Subotica",
+    "url": "https://madonna.rs",
+    "email": "rezervacije@madonna.rs",
+    "role": "Luksuzna svečana sala za svadbe i punoletstva Subotica",
+    "query": "sala za svadbe proslave vencanja subotica madonna",
+    "niche": "sala za svadbe"
+  },
+  {
+    "company": "Majkin Salaš Palić",
+    "url": "https://majkinsalas.co.rs",
+    "email": "majkinsalas@gmail.com",
+    "role": "Autentični salaš i restoran za venčanja i proslave Palić",
+    "query": "salas restoran vencanja proslave palic majkin salas",
+    "niche": "sala za svadbe"
+  },
+  {
+    "company": "IVER DOO Stara Pazova",
+    "url": "https://iverbanovci.rs",
+    "email": "iverbanovci@gmail.com",
+    "role": "Projektovanje i izrada modernih kuhinja i enterijera Stara Pazova",
+    "query": "kuhinje po meri namestaj stara pazova iver",
+    "niche": "namestaj"
+  },
+  {
+    "company": "Medentina Digital Sremska Mitrovica",
+    "url": "https://medentinadigital.rs",
+    "email": "medentinaplus@gmail.com",
+    "role": "Savremeni centar za digitalnu stomatologiju Sremska Mitrovica",
+    "query": "stomatolog digitalna stomatologija sremska mitrovica medentina",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Dr Elor Sremska Mitrovica",
+    "url": "https://drelor.rs",
+    "email": "ordinacija.elor@gmail.com",
+    "role": "Stomatološka praksa i estetska stomatologija Sremska Mitrovica",
+    "query": "stomatolog zubar sremska mitrovica dr elor",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Ridens Dental Plaza Sombor",
+    "url": "https://ridens.rs",
+    "email": "office@ridens.rs",
+    "role": "Savremena dentalna klinika Sombor",
+    "query": "stomatoloska klinika zubar sombor ridens",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Hotel Oaza Svečane Sale Kikinda",
+    "url": "https://hoteloazakikinda.com",
+    "email": "h.oaza0230@gmail.com",
+    "role": "Ekskluzivne svečane sale za venčanja i proslave Kikinda",
+    "query": "sala za svadbe proslave vencanja kikinda hotel oaza",
+    "niche": "sala za svadbe"
+  },
+  {
+    "company": "Étage Prostor za Proslave Vršac",
+    "url": "https://etagevrsac.rs",
+    "email": "etagerestoranvrsac@gmail.com",
+    "role": "Moderan prostor i restoran za svadbe i proslave Vršac",
+    "query": "sala za svadbe proslave vencanja vrsac etage",
+    "niche": "sala za svadbe"
+  },
+  {
+    "company": "Smile Concept Novi Sad",
+    "url": "https://smileconcept.rs",
+    "email": "kontakt@smileconcept.rs",
+    "role": "Centar za estetsku stomatologiju i implantologiju Novi Sad",
+    "query": "stomatolog implantologija estetika novi sad smile concept",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Ćetković Dental Studio Novi Sad",
+    "url": "https://cetkovicdentalstudio.rs",
+    "email": "cetkovicdental@gmail.com",
+    "role": "Specijalistička stomatološka ordinacija Novi Sad",
+    "query": "stomatolog zubar novi sad cetkovic dental studio",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "In Dental Novi Sad",
+    "url": "https://indental.rs",
+    "email": "indentalinfo@gmail.com",
+    "role": "Savremena stomatološka ordinacija i protetika Novi Sad",
+    "query": "stomatolog protetika novi sad in dental",
+    "niche": "poliklinika"
+  }
+]

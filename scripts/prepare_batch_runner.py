@@ -6,8 +6,8 @@ import sys
 sys.path.insert(0, "src")
 from outreach.personalizer import Personalizer
 
-def populate_batch(batch_num: int, start_idx: int, count: int):
-    pool = json.load(open("scripts/pool_batches220_to_224.json", encoding="utf-8"))
+def populate_batch(batch_num: int, start_idx: int, count: int, pool_file: str = "scripts/pool_batches220_to_224.json"):
+    pool = json.load(open(pool_file, encoding="utf-8"))
     history_file = os.path.join(".mp", "sent_emails_history.txt")
     sent_history = set()
     if os.path.exists(history_file):
@@ -69,4 +69,5 @@ if __name__ == "__main__":
     b_num = int(sys.argv[1])
     s_idx = int(sys.argv[2])
     c_cnt = int(sys.argv[3])
-    populate_batch(b_num, s_idx, c_cnt)
+    p_file = sys.argv[4] if len(sys.argv) > 4 else "scripts/pool_batches220_to_224.json"
+    populate_batch(b_num, s_idx, c_cnt, p_file)

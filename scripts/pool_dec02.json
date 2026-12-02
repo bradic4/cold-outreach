@@ -1,0 +1,802 @@
+[
+  {
+    "company": "Dental Centar Amidžić Novi Sad",
+    "url": "https://dentalcentaramidzic.com",
+    "email": "info@dentalcentaramidzic.com",
+    "role": "Dentalni centar Novi Sad",
+    "query": "stomatolog dental centar novi sad amidzic",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Dental Centar Mirković Novi Sad",
+    "url": "https://dentalcentarmirkovic.com",
+    "email": "info@dentalcentarmirkovic.com",
+    "role": "Dentalni centar Novi Sad",
+    "query": "stomatolog dental centar novi sad mirkovic",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Hotel Kragujevac",
+    "url": "https://hotelkragujevac.com",
+    "email": "restoran@hotelkragujevac.com",
+    "role": "Hotelski restoran i svečane sale Kragujevac",
+    "query": "hotel sala za svadbe kragujevac",
+    "niche": "sala za svadbe"
+  },
+  {
+    "company": "Restoran Babiko EX Kruševac",
+    "url": "https://babikoex.rs",
+    "email": "babikoex@gmail.com",
+    "role": "Restoran i svečana sala Kruševac",
+    "query": "sala za svadbe krusevac babiko",
+    "niche": "sala za svadbe"
+  },
+  {
+    "company": "Restoran Konak Kruševac",
+    "url": "https://konak.rs",
+    "email": "info@konak.rs",
+    "role": "Restoran i svečana sala Kruševac",
+    "query": "sala za svadbe krusevac konak",
+    "niche": "sala za svadbe"
+  },
+  {
+    "company": "Opšta bolnica Sveti Jovan Zrenjanin",
+    "url": "https://sveti-jovan.com",
+    "email": "obsvetijovan@gmail.com",
+    "role": "Privatna opšta bolnica Zrenjanin",
+    "query": "privatna bolnica urologija ginekologija zrenjanin sveti jovan",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Solar Medical Center Novi Beograd",
+    "url": "https://solarmedical.rs",
+    "email": "info@solarmedical.rs",
+    "role": "Poliklinika Novi Beograd",
+    "query": "poliklinika novi beograd solar medical",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Dental Centar BP Beograd",
+    "url": "https://dentalcentarbp.rs",
+    "email": "dentalcentarbp@gmail.com",
+    "role": "Stomatološka ordinacija Stari grad Beograd",
+    "query": "stomatolog stari grad beograd dental centar bp",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Restoran Pečat Vračar",
+    "url": "https://pecatrestoran.rs",
+    "email": "restoranpecat@gmail.com",
+    "role": "Restoran za proslave Vračar Beograd",
+    "query": "restoran proslave vracar beograd pecat",
+    "niche": "sala za svadbe"
+  },
+  {
+    "company": "Amphora Event Centar Novi Beograd",
+    "url": "https://restoranamphora.co.rs",
+    "email": "restoranamphora@gmail.com",
+    "role": "Event centar i sala za svadbe Novi Beograd",
+    "query": "event centar sala za svadbe novi beograd amphora",
+    "niche": "sala za svadbe"
+  },
+  {
+    "company": "Svečana sala Avenija Novi Beograd",
+    "url": "https://avenija.rs",
+    "email": "info@avenija.rs",
+    "role": "Svečana sala za svadbe i proslave Novi Beograd",
+    "query": "sala za svadbe novi beograd avenija",
+    "niche": "sala za svadbe"
+  },
+  {
+    "company": "Neopediatrica Beograd",
+    "url": "https://neopediatrica.rs",
+    "email": "info@neopediatrica.rs",
+    "role": "Pedijatrijska ordinacija Vračar Beograd",
+    "query": "pedijatar ordinacija vracar beograd neopediatrica",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Dimedica Novi Beograd",
+    "url": "https://dimedica.rs",
+    "email": "info@dimedica.rs",
+    "role": "Pedijatrijska ordinacija Novi Beograd",
+    "query": "pedijatar novi beograd dimedica",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Mali Svet Zvezdara",
+    "url": "https://poms.rs",
+    "email": "ordinacija@poms.rs",
+    "role": "Pedijatrijska ordinacija Zvezdara Beograd",
+    "query": "pedijatar zvezdara beograd mali svet",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Pediatrium Beograd",
+    "url": "https://pediatrium.rs",
+    "email": "zakazivanje@pediatrium.rs",
+    "role": "Pedijatrijska ordinacija Beograd",
+    "query": "pedijatar ordinacija beograd pediatrium",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "NeoKids Senjak Beograd",
+    "url": "https://neokids.rs",
+    "email": "neokids@neokids.rs",
+    "role": "Pedijatrijska ordinacija Senjak Beograd",
+    "query": "pedijatar senjak beograd neokids",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "ORL Medic Vidikovac Beograd",
+    "url": "https://orlmedic.rs",
+    "email": "info@orlmedic.rs",
+    "role": "Specijalistička ORL ordinacija Beograd",
+    "query": "orl ordinacija vidikovac beograd orl medic",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "ORL Centar Stari grad Beograd",
+    "url": "https://orlcentar.rs",
+    "email": "info@orlcentar.rs",
+    "role": "Specijalistička ORL ordinacija Stari grad Beograd",
+    "query": "orl ordinacija stari grad beograd orl centar",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Centar za sluh i ravnotežu Beograd",
+    "url": "https://csr.rs",
+    "email": "info@csr.rs",
+    "role": "ORL ordinacija Stari grad Beograd",
+    "query": "orl ordinacija stari grad beograd centar za sluh",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Eurosleep Beograd",
+    "url": "https://eurosleep.co.rs",
+    "email": "office@eurosleep.co.rs",
+    "role": "Specijalistička ORL ordinacija Beograd",
+    "query": "orl ordinacija beograd eurosleep",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Ordinacija Dr Mirjana Lukić Novi Sad",
+    "url": "https://pedijatrija-lukic.rs",
+    "email": "ordinacija.mirjanalukic@gmail.com",
+    "role": "Specijalistička pedijatrijska ordinacija Novi Sad",
+    "query": "pedijatar novi sad dr mirjana lukic",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Poliklinika Dr Rončević Vračar",
+    "url": "https://poliklinikadrrroncevic.rs",
+    "email": "drroncevic@yahoo.com",
+    "role": "Privatna poliklinika Vračar Beograd",
+    "query": "poliklinika vracar beograd dr roncevic",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Pedijatrijska ordinacija Dr Aneta Jovanović",
+    "url": "https://dranetajovanovic.rs",
+    "email": "dranetajovanovic@gmail.com",
+    "role": "Specijalistička pedijatrijska ordinacija Vračar Beograd",
+    "query": "pedijatar vracar beograd dr aneta jovanovic",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Pedijatrijska ordinacija Cvetić Vračar",
+    "url": "https://cveticordinacija.rs",
+    "email": "cvetic.ordinacija@gmail.com",
+    "role": "Pedijatrijska ordinacija Vračar Beograd",
+    "query": "pedijatar vracar beograd cvetic",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Ordinacija Dr Mladenović Novi Sad",
+    "url": "https://drmladenovic.com",
+    "email": "mladenovic.stom@gmail.com",
+    "role": "Stomatološka ordinacija Novi Sad",
+    "query": "stomatolog novi sad dr mladenovic",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Art of Smile Novi Sad",
+    "url": "https://artofsmile-stomatolog.rs",
+    "email": "021stomatolog@gmail.com",
+    "role": "Stomatološka ordinacija Novi Sad",
+    "query": "stomatolog novi sad art of smile",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Ordinacija Dr Rakić Novi Sad",
+    "url": "https://drrakic.com",
+    "email": "drjrakic@gmail.com",
+    "role": "Stomatološka ordinacija Novi Sad",
+    "query": "stomatolog novi sad dr rakic",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Drvo Dekor Enterijer Vrčin Beograd",
+    "url": "https://drvodekorenterijer.rs",
+    "email": "tihomir.janicijevic@gmail.com",
+    "role": "Kuhinje po meri i američki plakari Beograd",
+    "query": "kuhinje po meri plakari vrcin beograd drvo dekor",
+    "niche": "namestaj"
+  },
+  {
+    "company": "Restoran za svadbe Dve Kule Zemun",
+    "url": "https://restoranzaproslave.co.rs",
+    "email": "restorandvekule@gmail.com",
+    "role": "Restoran i svečane sale za svadbe Zemun Beograd",
+    "query": "restoran sala za svadbe zemun beograd dve kule",
+    "niche": "sala za svadbe"
+  },
+  {
+    "company": "BioDent-Marković Vračar",
+    "url": "https://biodentmarkovicbgd.rs",
+    "email": "biodentmarkovicbgd@gmail.com",
+    "role": "Stomatološka ordinacija Vračar Beograd",
+    "query": "stomatolog vracar beograd biodent markovic",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Poliklinika Žikić D. Novi Sad",
+    "url": "https://poliklinikazikicd.rs",
+    "email": "ordinacijazikicd@gmail.com",
+    "role": "Privatna poliklinika Novi Sad",
+    "query": "poliklinika novi sad zikic",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Poliklinika GoG Novi Sad",
+    "url": "https://poliklinikagog.rs",
+    "email": "poliklinika.gogss@gmail.com",
+    "role": "Privatna poliklinika Novi Sad",
+    "query": "poliklinika novi sad gog",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "MC Poliklinika Kovačević Novi Sad",
+    "url": "https://mckovacevic.rs",
+    "email": "mcordinacijakovacevic@gmail.com",
+    "role": "Privatna poliklinika Novi Sad",
+    "query": "poliklinika novi sad mc kovacevic",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Ordinacija Primarijus Novi Sad",
+    "url": "https://primarijus.rs",
+    "email": "ordinacijaprimarijus@gmail.com",
+    "role": "Ordinacija opšte medicine Novi Sad",
+    "query": "ordinacija opsta medicina novi sad primarijus",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Center of Integrative Medicine Novi Sad",
+    "url": "https://cim.rs",
+    "email": "cimordinacija@gmail.com",
+    "role": "Specijalistička ordinacija Novi Sad",
+    "query": "ordinacija integrativna medicina novi sad cim",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Pedijatrijska ordinacija Bambi Novi Sad",
+    "url": "https://ordinacijabambi.rs",
+    "email": "ordinacija.bambi@gmail.com",
+    "role": "Pedijatrijska ordinacija Novi Sad",
+    "query": "pedijatar novi sad bambi",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Top Nameštaj po Meri",
+    "url": "https://topnamestajpomeri.rs",
+    "email": "topnamestajpomeri@gmail.com",
+    "role": "Izrada kuhinja i nameštaja po meri Srbija",
+    "query": "kuhinje po meri namestaj srbija",
+    "niche": "namestaj"
+  },
+  {
+    "company": "Salaš Stanković Sečanj",
+    "url": "https://salasstankovic.com",
+    "email": "info@salasstankovic.com",
+    "role": "Salaš i prostor za venčanja i proslave Vojvodina",
+    "query": "salas vencanja proslave vojvodina secanj stankovic",
+    "niche": "sala za svadbe"
+  },
+  {
+    "company": "Hotel Vojvodina Zrenjanin",
+    "url": "https://hotel-vojvodina.rs",
+    "email": "zlatko.lojpur@hotel-vojvodina.rs",
+    "role": "Hotelske svečane sale za svadbe Zrenjanin",
+    "query": "hotel sala za svadbe zrenjanin vojvodina",
+    "niche": "sala za svadbe"
+  },
+  {
+    "company": "Stomatološka ordinacija MY DENT Novi Beograd",
+    "url": "https://mydent.rs",
+    "email": "stevangvozdenovic@gmail.com",
+    "role": "Stomatološka ordinacija Novi Beograd",
+    "query": "stomatolog novi beograd my dent",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Stomatološka ordinacija Ninković Novi Beograd",
+    "url": "https://stomatologijaninkovic.rs",
+    "email": "stomatologijaninkovic@gmail.com",
+    "role": "Stomatološka ordinacija Novi Beograd",
+    "query": "stomatolog novi beograd ninkovic",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Ordinacija Sveti Kuzman i Damjan Beograd",
+    "url": "https://svetikuzmanidamjan.rs",
+    "email": "ordinacijasvetikuzmanidamjan@gmail.com",
+    "role": "Kardiološka i internistička ordinacija Novi Beograd",
+    "query": "kardiolog internista novi beograd sveti kuzman",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "SGPRO Kuhinje Batajnica Beograd",
+    "url": "https://sgprokuhinje.rs",
+    "email": "info@sgprokuhinje.rs",
+    "role": "Izrada modernih kuhinja po meri Beograd",
+    "query": "kuhinje po meri batajnica beograd sgpro",
+    "niche": "namestaj"
+  },
+  {
+    "company": "Dental SPA centar Niš",
+    "url": "https://dentalspa.co.rs",
+    "email": "office@dentalspa.co.rs",
+    "role": "Specijalistička stomatološka ordinacija Niš",
+    "query": "stomatolog ordinacija nis dental spa",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Ordinacija Jordačević Niš",
+    "url": "https://jordacevic.com",
+    "email": "info@jordacevic.com",
+    "role": "Stomatološka ordinacija Niš",
+    "query": "stomatolog ordinacija nis jordacevic",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Dental Clinic Milošević Niš",
+    "url": "https://dentalclinicmilosevic.rs",
+    "email": "info@dentalclinicmilosevic.rs",
+    "role": "Dentalna klinika Niš",
+    "query": "stomatolog klinika nis milosevic",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Nameštaj Hajduk Subotica",
+    "url": "https://namestajhajduk.rs",
+    "email": "viktor.hajduk1997@gmail.com",
+    "role": "Proizvodnja kuhinja i nameštaja po meri Subotica",
+    "query": "namestaj po meri kuhinje subotica hajduk",
+    "niche": "namestaj"
+  },
+  {
+    "company": "Rational Nameštaj Novi Sad",
+    "url": "https://rational-namestaj.rs",
+    "email": "rationalns@gmail.com",
+    "role": "Projektovanje i izrada kuhinja i plakara Novi Sad",
+    "query": "kuhinje po meri plakari novi sad rational",
+    "niche": "namestaj"
+  },
+  {
+    "company": "Stolarija Dražić Kać Novi Sad",
+    "url": "https://stolarija-drazic.rs",
+    "email": "stolarijadrazic@gmail.com",
+    "role": "Izrada kuhinja po meri i stolarije Novi Sad",
+    "query": "kuhinje po meri stolarija novi sad drazic",
+    "niche": "namestaj"
+  },
+  {
+    "company": "Suvenir Event Centar Novi Sad",
+    "url": "https://fiesta-event.rs",
+    "email": "info@fiesta-event.rs",
+    "role": "Event centar i sala za svadbe Novi Sad",
+    "query": "event centar sala za svadbe novi sad suvenir fiesta",
+    "niche": "sala za svadbe"
+  },
+  {
+    "company": "Specijalistička ordinacija Milenković Beograd",
+    "url": "https://drmilenkovic.com",
+    "email": "info@drmilenkovic.com",
+    "role": "Specijalistička ginekološka ordinacija Beograd",
+    "query": "ginekolog ordinacija beograd milenkovic",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Gemma Clinic Beograd",
+    "url": "https://gemmaclinic.rs",
+    "email": "office@gemmaclinic.rs",
+    "role": "Specijalna bolnica za ginekologiju Beograd",
+    "query": "ginekologija bolnica beograd gemma clinic",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Tesla Medical Group Beograd",
+    "url": "https://teslamedical.rs",
+    "email": "office@teslamedical.rs",
+    "role": "Poliklinika i ginekologija Beograd na vodi",
+    "query": "poliklinika ginekologija beograd tesla medical",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Specijalna bolnica Intermedicus Bis",
+    "url": "https://intermedicusbis.rs",
+    "email": "office@intermedicusbis.rs",
+    "role": "Specijalna bolnica za ginekologiju Novi Beograd",
+    "query": "ginekologija bolnica novi beograd intermedicus bis",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Ginekološka ordinacija Iv Medic Vračar",
+    "url": "https://ivmedic.rs",
+    "email": "ivmedicvracar@gmail.com",
+    "role": "Specijalistička ginekološka ordinacija Vračar Beograd",
+    "query": "ginekolog vracar beograd iv medic",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Janković Dental Tim Zemun",
+    "url": "https://jankovicdentaltim.rs",
+    "email": "beogradstomatolog@gmail.com",
+    "role": "Stomatološka ordinacija Zemun Beograd",
+    "query": "stomatolog zemun beograd jankovic",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "B Dental Dr Đukić Zemun",
+    "url": "https://bdental.rs",
+    "email": "dentalbzemun@gmail.com",
+    "role": "Stomatološka ordinacija Zemun Beograd",
+    "query": "stomatolog zemun beograd b dental",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Alta Dent Zemun",
+    "url": "https://altadent.co.rs",
+    "email": "altadentzemun@gmail.com",
+    "role": "Stomatološka ordinacija Zemun Beograd",
+    "query": "stomatolog zemun beograd alta dent",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Stomatološka ordinacija Kolak Zvezdara",
+    "url": "https://ordinacijakolak.com",
+    "email": "ordinacijakolak@gmail.com",
+    "role": "Stomatološka ordinacija Zvezdara Beograd",
+    "query": "stomatolog zvezdara beograd kolak",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Poliklinika Medicor Novi Beograd",
+    "url": "https://medicor.rs",
+    "email": "medicor.rs@gmail.com",
+    "role": "Privatna poliklinika Novi Beograd",
+    "query": "poliklinika novi beograd medicor",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Endokrinološka ordinacija EndoSam",
+    "url": "https://endosam.rs",
+    "email": "ordinacija.samardzic@gmail.com",
+    "role": "Specijalistička endokrinološka ordinacija Novi Beograd",
+    "query": "endokrinolog novi beograd endosam",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "VN Medical Novi Beograd",
+    "url": "https://vnmedical.rs",
+    "email": "vnmedical.ordinacija@gmail.com",
+    "role": "Lekarska ordinacija Novi Beograd",
+    "query": "ordinacija novi beograd vn medical",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Restoran Vedrik Niš",
+    "url": "https://restoranvedrik.rs",
+    "email": "restoranvedrik@gmail.com",
+    "role": "Restoran i etno sala za proslave Niš",
+    "query": "restoran proslave nis vedrik",
+    "niche": "sala za svadbe"
+  },
+  {
+    "company": "Restoran Rezidencija 1999 Kragujevac",
+    "url": "https://rezidencija1999.rs",
+    "email": "rezidencijarestoran@gmail.com",
+    "role": "Restoran za proslave Kragujevac",
+    "query": "restoran proslave kragujevac rezidencija",
+    "niche": "sala za svadbe"
+  },
+  {
+    "company": "Restoran Tradicija Kragujevac",
+    "url": "https://restorantradicija.rs",
+    "email": "restorantradicija@gmail.com",
+    "role": "Restoran za proslave i okupljanja Kragujevac",
+    "query": "restoran proslave kragujevac tradicija",
+    "niche": "sala za svadbe"
+  },
+  {
+    "company": "Restoran Petrović Čačak",
+    "url": "https://restoran-petrovic.rs",
+    "email": "restoran.petrovic2009@gmail.com",
+    "role": "Restoran i sala za veselja Čačak",
+    "query": "restoran sala za svadbe cacak petrovic",
+    "niche": "sala za svadbe"
+  },
+  {
+    "company": "FizioPraktik HM Novi Sad",
+    "url": "https://fiziopraktik.rs",
+    "email": "fiziopraktik@gmail.com",
+    "role": "Centar za fizikalnu terapiju Novi Sad",
+    "query": "fizikalna terapija novi sad fiziopraktik",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Reumatologija Dr Ivica Jeremić Beograd",
+    "url": "https://reumatologija.rs",
+    "email": "reumatologija.bg@gmail.com",
+    "role": "Ordinacija za fizikalnu medicinu i reumatologiju Beograd",
+    "query": "reumatolog fizikalna medicina beograd",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "ASAP Fizioterapija Beograd",
+    "url": "https://asap.rs",
+    "email": "asap.beograd@gmail.com",
+    "role": "Centar za fizikalnu terapiju i rehabilitaciju Beograd",
+    "query": "fizikalna terapija rehabilitacija beograd asap",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "House of Smile Stari grad Beograd",
+    "url": "https://houseofsmile.rs",
+    "email": "smilehouseofsmile@gmail.com",
+    "role": "Stomatološka ordinacija Stari grad Beograd",
+    "query": "stomatolog stari grad beograd house of smile",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Stomatološka ordinacija Dr Nikola Popović",
+    "url": "https://ordinacija42.rs",
+    "email": "ordinacija42@gmail.com",
+    "role": "Stomatološka ordinacija Stari grad Beograd",
+    "query": "stomatolog stari grad beograd nikola popovic",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Dental Manufaktura Dr Medojević",
+    "url": "https://drmedojevic.rs",
+    "email": "drmedojevic@gmail.com",
+    "role": "Stomatološka ordinacija Stari grad Beograd",
+    "query": "stomatolog stari grad beograd medojevic",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Lena Dent BG Palilula",
+    "url": "https://lenadent.rs",
+    "email": "lenadentbg@gmail.com",
+    "role": "Stomatološka ordinacija Palilula Beograd",
+    "query": "stomatolog palilula beograd lena dent",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Ginekološka ordinacija Ginnea 011 Beograd",
+    "url": "https://drpecic.rs",
+    "email": "ginnea011@gmail.com",
+    "role": "Specijalistička ginekološko-akušerska ordinacija Beograd",
+    "query": "ginekolog ordinacija beograd ginnea 011",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Ordinacija Petronijević Beograd",
+    "url": "https://ordinacija-petronijevic.rs",
+    "email": "ordinacija.petronijevic@gmail.com",
+    "role": "Ginekološko-akušerska ordinacija Zvezdara Beograd",
+    "query": "ginekolog zvezdara beograd petronijevic",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Laeda Medical Vračar",
+    "url": "https://laedamedical.rs",
+    "email": "laedaaestheticcenter@gmail.com",
+    "role": "Estetska dermatologija i nega kože Vračar Beograd",
+    "query": "dermatologija estetska medicina vracar beograd laeda",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "DARCOM Kuhinje Voždovac",
+    "url": "https://darcomkuhinje.rs",
+    "email": "darcomkuhinje@gmail.com",
+    "role": "Kuhinje po meri i američki plakari Voždovac Beograd",
+    "query": "kuhinje po meri plakari vozdovac beograd darcom",
+    "niche": "namestaj"
+  },
+  {
+    "company": "Biro 51 Nameštaj po meri Beograd",
+    "url": "https://biro51.rs",
+    "email": "arh.biro51@gmail.com",
+    "role": "Projektovanje i izrada nameštaja po meri Beograd",
+    "query": "namestaj po meri kuhinje beograd biro 51",
+    "niche": "namestaj"
+  },
+  {
+    "company": "Wedding Gilles Beograd",
+    "url": "https://restoran-za-svadbe.rs",
+    "email": "wedding.gilles@gmail.com",
+    "role": "Sala za venčanja i svečane proslave Beograd",
+    "query": "sala za svadbe vencanja beograd wedding gilles",
+    "niche": "sala za svadbe"
+  },
+  {
+    "company": "Poliklinika Mirabiliss Niš",
+    "url": "https://poliklinika-mirabiliss.rs",
+    "email": "info@poliklinika-mirabiliss.rs",
+    "role": "Privatna poliklinika Niš",
+    "query": "poliklinika nis mirabiliss",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Ema Dent Žarkovo Čukarica",
+    "url": "https://emadent.rs",
+    "email": "emadentbgd@gmail.com",
+    "role": "Stomatološka ordinacija Čukarica Beograd",
+    "query": "stomatolog cukarica beograd ema dent",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Eurodent Čukarica Beograd",
+    "url": "https://eurodent-bg.rs",
+    "email": "eurodent.ord@gmail.com",
+    "role": "Stomatološka ordinacija Čukarica Beograd",
+    "query": "stomatolog cukarica beograd eurodent",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "3 Ag Dent Banovo brdo",
+    "url": "https://3agdent.rs",
+    "email": "3agdent@gmail.com",
+    "role": "Stomatološka ordinacija Banovo brdo Beograd",
+    "query": "stomatolog banovo brdo 3 ag dent",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Umiljenović Dental Rakovica",
+    "url": "https://umiljenovicdental.rs",
+    "email": "umiljenovic.dental@gmail.com",
+    "role": "Stomatološka ordinacija Rakovica Beograd",
+    "query": "stomatolog rakovica beograd umiljenovic",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "NK Poliklinika Plus Novi Sad",
+    "url": "https://nkpoliklinika.co.rs",
+    "email": "nkpoliklinika@gmail.com",
+    "role": "Poliklinika za kardiologiju i internu medicinu Novi Sad",
+    "query": "poliklinika kardiologija novi sad nk",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Ordinacija Kardiologija Dr Tisa Novi Sad",
+    "url": "https://kardiologija.in.rs",
+    "email": "drtisakojadinovic@gmail.com",
+    "role": "Kardiološka i endokrinološka ordinacija Novi Sad",
+    "query": "kardiologija endokrinologija novi sad dr tisa",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Salon nameštaja Meblano Kragujevac",
+    "url": "https://meblano.com",
+    "email": "meblano@gmail.com",
+    "role": "Kuhinje i opremanje enterijera Kragujevac",
+    "query": "namestaj kuhinje kragujevac meblano",
+    "niche": "namestaj"
+  },
+  {
+    "company": "Mobex Nameštaj Niš",
+    "url": "https://mobex.rs",
+    "email": "dulicamobex@gmail.com",
+    "role": "Proizvodnja kuhinja i nameštaja po meri Niš",
+    "query": "kuhinje po meri namestaj nis mobex",
+    "niche": "namestaj"
+  },
+  {
+    "company": "Prava Priča Event Centar Voždovac",
+    "url": "https://pravaprica011.rs",
+    "email": "restoranpravaprica011@gmail.com",
+    "role": "Restoran i svečana sala za proslave Voždovac Beograd",
+    "query": "event centar sala za svadbe vozdovac beograd prava prica",
+    "niche": "sala za svadbe"
+  },
+  {
+    "company": "Restoran Žuta Greda Vračar",
+    "url": "https://restorangreda.rs",
+    "email": "restoranzutagreda@gmail.com",
+    "role": "Restoran za proslave Vračar Beograd",
+    "query": "restoran proslave vracar beograd zuta greda",
+    "niche": "sala za svadbe"
+  },
+  {
+    "company": "Etno krčma Didara Zemun",
+    "url": "https://etnokrcmadidara.rs",
+    "email": "didaraetno@gmail.com",
+    "role": "Restoran za proslave Zemun Beograd",
+    "query": "restoran proslave zemun beograd didara",
+    "niche": "sala za svadbe"
+  },
+  {
+    "company": "Me Denta Vračar Beograd",
+    "url": "https://me-denta.com",
+    "email": "office@me-denta.com",
+    "role": "Stomatološka ordinacija Vračar Beograd",
+    "query": "stomatolog vracar beograd me denta",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Stevan Bajilov Nameštaj po meri Novi Sad",
+    "url": "https://stevanbajilov.rs",
+    "email": "stevanbajilov@gmail.com",
+    "role": "Izrada kuhinja po meri i plakara Novi Sad",
+    "query": "kuhinje po meri plakari novi sad bajilov",
+    "niche": "namestaj"
+  },
+  {
+    "company": "Stomatološka ordinacija Plešta Novi Sad",
+    "url": "https://plesta.rs",
+    "email": "plesta.office@gmail.com",
+    "role": "Stomatološka ordinacija Novi Sad",
+    "query": "stomatolog novi sad plesta",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Ordinacija Oluški-Ilić Novi Sad",
+    "url": "https://ordinacijaoluskiilic.rs",
+    "email": "ordinacijailic@gmail.com",
+    "role": "Specijalistička stomatološka ordinacija Novi Sad",
+    "query": "stomatolog novi sad oluski ilic",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Mirčić Dent Kragujevac",
+    "url": "https://mircicdent.rs",
+    "email": "mircic.stom@gmail.com",
+    "role": "Stomatološka ordinacija Kragujevac",
+    "query": "stomatolog kragujevac mircic dent",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Mijema Dent Kragujevac",
+    "url": "https://mijemadent.rs",
+    "email": "mijemadent@gmail.com",
+    "role": "Stomatološka ordinacija Kragujevac",
+    "query": "stomatolog kragujevac mijema dent",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Radovanović Family Dental Kragujevac",
+    "url": "https://radovanovicfamilydental.rs",
+    "email": "radovanovic.family.dental@gmail.com",
+    "role": "Stomatološka ordinacija Kragujevac",
+    "query": "stomatolog kragujevac radovanovic",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Ordinacija Zuvić Kragujevac",
+    "url": "https://ordinacijazuvic.rs",
+    "email": "ordinacijazuvic@gmail.com",
+    "role": "Ordinacija za snimanje zuba Kragujevac",
+    "query": "snimanje zuba kragujevac zuvic",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Tekstura Buro Zemun Beograd",
+    "url": "https://teksturaburo.com",
+    "email": "sales@teksturaburo.com",
+    "role": "Izrada kuhinja po meri i garderobera Beograd",
+    "query": "kuhinje po meri garderoberi zemun beograd tekstura buro",
+    "niche": "namestaj"
+  }
+]

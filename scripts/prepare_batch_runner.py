@@ -26,16 +26,16 @@ def populate_batch(batch_num: int, start_idx: int, count: int, pool_file: str = 
 
         var = "A" if (idx % 2 == 0) else "B"
         lead_dict = {
-            "company": lead["company"],
+            "company": lead.get("company") or lead["name"],
             "url": lead["url"],
             "email": lead["email"],
-            "contact_name": lead["company"],
+            "contact_name": lead.get("company") or lead["name"],
             "first_name": "",
-            "role": lead["role"],
+            "role": lead.get("role") or f"{lead.get('niche', '')} {lead.get('city', '')}".strip(),
             "lighthouse_score": 42 if var == "A" else 40,
             "lcp_ms": 5600 if var == "A" else 5900,
             "tbt_ms": 520 if var == "A" else 580,
-            "query": lead["query"],
+            "query": lead.get("query") or lead.get("niche", ""),
             "variant": var,
             "ab_variant": var
         }

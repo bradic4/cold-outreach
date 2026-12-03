@@ -1,0 +1,826 @@
+[
+  {
+    "company": "F Dental Clinic Vračar Beograd",
+    "url": "https://fdentalclinic.rs",
+    "email": "office@fdentalclinic.rs",
+    "role": "Stomatološka ordinacija Vračar Beograd",
+    "query": "stomatolog vracar beograd f dental clinic",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Tehno Dental Vračar Beograd",
+    "url": "https://tehnodental.rs",
+    "email": "info@tehnodental.rs",
+    "role": "Stomatološka ordinacija Vračar Beograd",
+    "query": "stomatolog vracar beograd tehno dental",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Stomatološka ordinacija Mironicki Novi Sad",
+    "url": "https://mironicki.rs",
+    "email": "drmirmar@gmail.com",
+    "role": "Stomatološka ordinacija Novo naselje Novi Sad",
+    "query": "stomatolog novo naselje novi sad mironicki",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Dental Point Novi Sad",
+    "url": "https://dentalpointns.rs",
+    "email": "draganapetkovicns@gmail.com",
+    "role": "Stomatološka ordinacija Novo naselje Novi Sad",
+    "query": "stomatolog novo naselje novi sad dental point",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Poliklinika NERA Voždovac",
+    "url": "https://nerapoliklinika.rs",
+    "email": "nerapoliklinika@gmail.com",
+    "role": "Privatna poliklinika Voždovac Beograd",
+    "query": "poliklinika vozdovac beograd nera",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Specijalistička ordinacija Kum-Dent Niš",
+    "url": "https://kumdent.rs",
+    "email": "kumdent@gmail.com",
+    "role": "Specijalistička stomatološka ordinacija Pantelej Niš",
+    "query": "stomatolog pantelej nis kum dent",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Stomatološka ordinacija DumiDent Niš",
+    "url": "https://dumident.com",
+    "email": "dumident@gmail.com",
+    "role": "Stomatološka ordinacija Medijana Niš",
+    "query": "stomatolog medijana nis dumident",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Restoran Kesten Futog Novi Sad",
+    "url": "https://restorankesten.com",
+    "email": "kestenfutog@gmail.com",
+    "role": "Restoran za proslave i svadbe Futog Novi Sad",
+    "query": "restoran proslave svadbe futog novi sad kesten",
+    "niche": "sala za svadbe"
+  },
+  {
+    "company": "Baron Castel Novi Sad",
+    "url": "https://baron.rs",
+    "email": "baronfashion@gmail.com",
+    "role": "Event centar i sala za proslave Novi Sad",
+    "query": "sala za svadbe proslave novi sad baron castel",
+    "niche": "sala za svadbe"
+  },
+  {
+    "company": "Restoran Žar Mance Novi Sad",
+    "url": "https://zarmance-kisacka6.rs",
+    "email": "zarmancens@gmail.com",
+    "role": "Restoran i sala za proslave Novi Sad",
+    "query": "restoran proslave novi sad zar mance",
+    "niche": "sala za svadbe"
+  },
+  {
+    "company": "Restoran Marina Novi Sad",
+    "url": "https://restoranmarina.rs",
+    "email": "anaivanovic82@gmail.com",
+    "role": "Restoran za proslave Novi Sad",
+    "query": "restoran proslave novi sad marina",
+    "niche": "sala za svadbe"
+  },
+  {
+    "company": "Goga Group Božur Kać Novi Sad",
+    "url": "https://bozurkac.rs",
+    "email": "branageric@gmail.com",
+    "role": "Salaš i prostor za proslave Kać Novi Sad",
+    "query": "salas proslave kac novi sad bozur",
+    "niche": "sala za svadbe"
+  },
+  {
+    "company": "Stomatološka ordinacija Dr Vojinović",
+    "url": "https://gorandent.com",
+    "email": "vgoran@eunet.rs",
+    "role": "Stomatološka ordinacija Novi Beograd",
+    "query": "stomatolog novi beograd vojinovic",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Zubni implanti Beograd",
+    "url": "https://zubniimplantibeograd.rs",
+    "email": "info@zubniimplantibeograd.rs",
+    "role": "Stomatološka ordinacija Novi Beograd",
+    "query": "stomatolog implanti novi beograd",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Vesodent Novi Beograd",
+    "url": "https://vesodent.com",
+    "email": "vesodent@hotmail.rs",
+    "role": "Stomatološka ordinacija Novi Beograd",
+    "query": "stomatolog novi beograd vesodent",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Stomatološka ordinacija Dr Đokić Novi Beograd",
+    "url": "https://dentaldrmiodragdjokic.rs",
+    "email": "info@dentaldrmiodragdjokic.rs",
+    "role": "Stomatološka ordinacija Novi Beograd",
+    "query": "stomatolog novi beograd dr djokic",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Drvoprof-Plus Zvezdara Beograd",
+    "url": "https://drvoprofplus.rs",
+    "email": "drvoprof268@gmail.com",
+    "role": "Proizvodnja kuhinja, plakara i nameštaja po meri Zvezdara Beograd",
+    "query": "kuhinje po meri namestaj zvezdara beograd drvoprof",
+    "niche": "namestaj"
+  },
+  {
+    "company": "Ordinacija Simonović Kragujevac",
+    "url": "https://ordinacijasimonovic.rs",
+    "email": "ordinacijasimonovic@gmail.com",
+    "role": "Privatna lekarska ordinacija Kragujevac",
+    "query": "ordinacija kragujevac simonovic",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "ORL ordinacija Đunisijević Kragujevac",
+    "url": "https://orl-ordinacija.rs",
+    "email": "oliveradjunisijevic@gmail.com",
+    "role": "Specijalistička ORL ordinacija Kragujevac",
+    "query": "orl ordinacija kragujevac djunisijevic",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Poliklinika Dimić Niš",
+    "url": "https://poliklinikadimic.rs",
+    "email": "poliklinikadimic@gmail.com",
+    "role": "Privatna poliklinika Niš",
+    "query": "poliklinika nis dimic",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Poliklinika Anima Plus Niš",
+    "url": "https://animaplus.rs",
+    "email": "animaplusnis@gmail.com",
+    "role": "Privatna poliklinika Niš",
+    "query": "poliklinika nis anima plus",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Ordinacija DocMed Niš",
+    "url": "https://docmed.rs",
+    "email": "docmed.nis@gmail.com",
+    "role": "Lekarska ordinacija Niš",
+    "query": "ordinacija nis docmed",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Miren Medic Poliklinika Beograd",
+    "url": "https://mirenmedic.rs",
+    "email": "info@mirenmedic.rs",
+    "role": "Poliklinika i estetska medicina Voždovac Beograd",
+    "query": "poliklinika estetska medicina vozdovac beograd miren medic",
+    "niche": "poliklinika"
+  },
+  {
+    "company": "Dermastyle Beograd",
+    "url": "https://dermastyle.rs",
+    "email": "info@dermastyle.rs",
+    "role": "Dermatovenerologija i estetska medicina Beograd",
+    "query": "dermatologija estetska medicina beograd dermastyle",
+    "niche": "poliklinika"
+  },
+  {
+    "name": "Poliklinika Beograd",
+    "url": "https://poliklinika-beograd.com",
+    "domain": "poliklinika-beograd.com",
+    "email": "poliklinikabeograd@gmail.com",
+    "niche": "klinike",
+    "city": "Novi Beograd"
+  },
+  {
+    "name": "Stomatološka ordinacija Vilindent",
+    "url": "https://vilindent.rs",
+    "domain": "vilindent.rs",
+    "email": "jelena.vilindent@gmail.com",
+    "niche": "klinike",
+    "city": "Niš"
+  },
+  {
+    "name": "Centar savremene medicine",
+    "url": "https://centarsm.rs",
+    "domain": "centarsm.rs",
+    "email": "info@centarsm.rs",
+    "niche": "klinike",
+    "city": "Beograd"
+  },
+  {
+    "name": "Poliklinika dr Nikolić",
+    "url": "https://ordinacijanikolic.rs",
+    "domain": "ordinacijanikolic.rs",
+    "email": "ordinacijanikolic@yahoo.com",
+    "niche": "klinike",
+    "city": "Novi Sad"
+  },
+  {
+    "name": "Poliklinika Hipokrat Group",
+    "url": "https://hipokratgroup.rs",
+    "domain": "hipokratgroup.rs",
+    "email": "office@hipokratgroup.rs",
+    "niche": "klinike",
+    "city": "Niš"
+  },
+  {
+    "name": "Villa Palace Novi Sad",
+    "url": "https://villapalace.org",
+    "domain": "villapalace.org",
+    "email": "villapalacenovisad@gmail.com",
+    "niche": "eventi",
+    "city": "Novi Sad"
+  },
+  {
+    "name": "Svečana sala Kristal Veternik",
+    "url": "https://kristal-veternik.rs",
+    "domain": "kristal-veternik.rs",
+    "email": "petrolgas2005@gmail.com",
+    "niche": "eventi",
+    "city": "Veternik Novi Sad"
+  },
+  {
+    "name": "Restoran Kurjak Futog",
+    "url": "https://restorankurjak.rs",
+    "domain": "restorankurjak.rs",
+    "email": "kurjak0@gmail.com",
+    "niche": "eventi",
+    "city": "Futog"
+  },
+  {
+    "name": "Hotel Vidikovac Niš",
+    "url": "https://hotelvidikovac.rs",
+    "domain": "hotelvidikovac.rs",
+    "email": "vidikovac.nis@gmail.com",
+    "niche": "eventi",
+    "city": "Niš"
+  },
+  {
+    "name": "Svečana sala Fontana",
+    "url": "https://salafontana.rs",
+    "domain": "salafontana.rs",
+    "email": "salafontana18@gmail.com",
+    "niche": "eventi",
+    "city": "Kragujevac"
+  },
+  {
+    "name": "Carski Dvori Kragujevac",
+    "url": "https://carskidvori.rs",
+    "domain": "carskidvori.rs",
+    "email": "carskidvori@gmail.com",
+    "niche": "eventi",
+    "city": "Kragujevac"
+  },
+  {
+    "name": "Taverna Faro Kragujevac",
+    "url": "https://tavernafarokragujevac.rs",
+    "domain": "tavernafarokragujevac.rs",
+    "email": "tavernafaro@gmail.com",
+    "niche": "eventi",
+    "city": "Kragujevac"
+  },
+  {
+    "name": "Specijalistička oftalmološka ordinacija P&L",
+    "url": "https://ordinacijapl.rs",
+    "domain": "ordinacijapl.rs",
+    "email": "info@ordinacijapl.rs",
+    "niche": "klinike",
+    "city": "Novi Beograd"
+  },
+  {
+    "name": "Oftalmološka ordinacija dr Aleksandar Gaković",
+    "url": "https://aleksandargakovic.rs",
+    "domain": "aleksandargakovic.rs",
+    "email": "gakovic.info@gmail.com",
+    "niche": "klinike",
+    "city": "Beograd"
+  },
+  {
+    "name": "Centar Dr Dina Klevernić",
+    "url": "https://drdina.rs",
+    "domain": "drdina.rs",
+    "email": "drdinaklevernic@gmail.com",
+    "niche": "klinike",
+    "city": "Beograd"
+  },
+  {
+    "name": "Balkan Eye Hospital",
+    "url": "https://balkaneyehospital.rs",
+    "domain": "balkaneyehospital.rs",
+    "email": "balkaneyecenter@gmail.com",
+    "niche": "klinike",
+    "city": "Beograd"
+  },
+  {
+    "name": "BT očna klinika",
+    "url": "https://btocnicentar.rs",
+    "domain": "btocnicentar.rs",
+    "email": "office@btocnicentar.rs",
+    "niche": "klinike",
+    "city": "Novi Sad"
+  },
+  {
+    "name": "Očna kuća Axis Visualis",
+    "url": "https://axisvisualis.rs",
+    "domain": "axisvisualis.rs",
+    "email": "axisvisualis@gmail.com",
+    "niche": "klinike",
+    "city": "Novi Sad"
+  },
+  {
+    "name": "Focus Fizikal",
+    "url": "https://fizikalnaterapija-beograd.com",
+    "domain": "fizikalnaterapija-beograd.com",
+    "email": "info@ffb.rs",
+    "niche": "klinike",
+    "city": "Vračar Beograd"
+  },
+  {
+    "name": "SMA Clinic",
+    "url": "https://smaclinic.com",
+    "domain": "smaclinic.com",
+    "email": "smaklinikabeograd@gmail.com",
+    "niche": "klinike",
+    "city": "Beograd"
+  },
+  {
+    "name": "Ambulanta Nika",
+    "url": "https://nika.rs",
+    "domain": "nika.rs",
+    "email": "ambulanta@nika.rs",
+    "niche": "klinike",
+    "city": "Palilula Beograd"
+  },
+  {
+    "name": "ST Medicina",
+    "url": "https://stmedicina.co.rs",
+    "domain": "stmedicina.co.rs",
+    "email": "office@stmedicina.co.rs",
+    "niche": "klinike",
+    "city": "Novi Sad"
+  },
+  {
+    "name": "Imprese DOO",
+    "url": "https://imprese.rs",
+    "domain": "imprese.rs",
+    "email": "imprese.rs@gmail.com",
+    "niche": "kuhinje",
+    "city": "Zemun Beograd"
+  },
+  {
+    "name": "Stolarija Jerosimić",
+    "url": "https://stolarijajerosimic.rs",
+    "domain": "stolarijajerosimic.rs",
+    "email": "office@stolarijajerosimic.rs",
+    "niche": "kuhinje",
+    "city": "Pančevo"
+  },
+  {
+    "name": "Protić-Co DOO",
+    "url": "https://proticco.com",
+    "domain": "proticco.com",
+    "email": "kuhinjeprotic@gmail.com",
+    "niche": "kuhinje",
+    "city": "Zemun Beograd"
+  },
+  {
+    "name": "Exclusive Holl & Stage",
+    "url": "https://exclusiveholl.com",
+    "domain": "exclusiveholl.com",
+    "email": "info@exclusiveholl.com",
+    "niche": "eventi",
+    "city": "Krnjača Beograd"
+  },
+  {
+    "name": "Staro Burence Zemun",
+    "url": "https://staroburence.co.rs",
+    "domain": "staroburence.co.rs",
+    "email": "kovija85@gmail.com",
+    "niche": "eventi",
+    "city": "Zemun Beograd"
+  },
+  {
+    "name": "Dermatološki centar Dr Borozan",
+    "url": "https://drborozan.com",
+    "domain": "drborozan.com",
+    "email": "svetlana.borozan@gmail.com",
+    "niche": "klinike",
+    "city": "Beograd"
+  },
+  {
+    "name": "Ordinacija Dr Bojić",
+    "url": "https://drbojic.com",
+    "domain": "drbojic.com",
+    "email": "drbojic1@gmail.com",
+    "niche": "klinike",
+    "city": "Beograd"
+  },
+  {
+    "name": "CosmoDerm Novi Sad",
+    "url": "https://cosmoderm.rs",
+    "domain": "cosmoderm.rs",
+    "email": "cosmoderm.rs@gmail.com",
+    "niche": "klinike",
+    "city": "Novi Sad"
+  },
+  {
+    "name": "Poliklinika Nada Diva",
+    "url": "https://nadadiva.rs",
+    "domain": "nadadiva.rs",
+    "email": "klinika@nadadiva.rs",
+    "niche": "klinike",
+    "city": "Novi Sad"
+  },
+  {
+    "name": "Ordinacija Inter-Kardio",
+    "url": "https://ordinacijainterkardio.rs",
+    "domain": "ordinacijainterkardio.rs",
+    "email": "office@ordinacijainterkardio.rs",
+    "niche": "klinike",
+    "city": "Beograd"
+  },
+  {
+    "name": "Ordinacija dr Maja Nešović",
+    "url": "https://kardiologbeograd.rs",
+    "domain": "kardiologbeograd.rs",
+    "email": "zakazivanje@ordinacijanesovic.rs",
+    "niche": "klinike",
+    "city": "Vračar Beograd"
+  },
+  {
+    "name": "Ordinacija Dr Šljapić",
+    "url": "https://drsljapic.com",
+    "domain": "drsljapic.com",
+    "email": "ordinacijadrsljapic@gmail.com",
+    "niche": "klinike",
+    "city": "Novi Sad"
+  },
+  {
+    "name": "Citadela 023 Zrenjanin",
+    "url": "https://citadela023.rs",
+    "domain": "citadela023.rs",
+    "email": "office@citadela023.rs",
+    "niche": "eventi",
+    "city": "Zrenjanin"
+  },
+  {
+    "name": "Brod Bela Lađa Šabac",
+    "url": "https://belaladja.rs",
+    "domain": "belaladja.rs",
+    "email": "belaladja015@gmail.com",
+    "niche": "eventi",
+    "city": "Šabac"
+  },
+  {
+    "name": "Zdravi & Beli Zemun",
+    "url": "https://zdravibeli.com",
+    "domain": "zdravibeli.com",
+    "email": "zdravibeli@gmail.com",
+    "niche": "klinike",
+    "city": "Zemun"
+  },
+  {
+    "name": "Medica Centar Niš",
+    "url": "https://medicacentar.info",
+    "domain": "medicacentar.info",
+    "email": "ivanbubanovic@yahoo.com",
+    "niche": "klinike",
+    "city": "Niš"
+  },
+  {
+    "name": "Dar Medica",
+    "url": "https://darmedica.rs",
+    "domain": "darmedica.rs",
+    "email": "darmedica.ped@gmail.com",
+    "niche": "klinike",
+    "city": "Novi Beograd"
+  },
+  {
+    "name": "Vaša Mala Klinika",
+    "url": "https://vasamalaklinika.rs",
+    "domain": "vasamalaklinika.rs",
+    "email": "vmkkontakt@gmail.com",
+    "niche": "klinike",
+    "city": "Novi Beograd"
+  },
+  {
+    "name": "Enterijer Massiv",
+    "url": "https://massiv.rs",
+    "domain": "massiv.rs",
+    "email": "massiventerijer@gmail.com",
+    "niche": "kuhinje",
+    "city": "Pančevo"
+  },
+  {
+    "name": "Events centar Anđela",
+    "url": "https://andjela-events.rs",
+    "domain": "andjela-events.rs",
+    "email": "eventscentarandjela@gmail.com",
+    "niche": "eventi",
+    "city": "Šabac"
+  },
+  {
+    "name": "Hotel & Spa Euforia",
+    "url": "https://euforia.rs",
+    "domain": "euforia.rs",
+    "email": "info@euforia.rs",
+    "niche": "eventi",
+    "city": "Šabac"
+  },
+  {
+    "name": "Bit Events Novi Sad",
+    "url": "https://bitevents.rs",
+    "domain": "bitevents.rs",
+    "email": "office@bitevents.rs",
+    "niche": "eventi",
+    "city": "Novi Sad"
+  },
+  {
+    "name": "L Medic Poliklinika",
+    "url": "https://lmedic.rs",
+    "domain": "lmedic.rs",
+    "email": "lmedicc2024@gmail.com",
+    "niche": "klinike",
+    "city": "Čačak"
+  },
+  {
+    "name": "Restoran R Club Jagodina",
+    "url": "https://restoranrclub.com",
+    "domain": "restoranrclub.com",
+    "email": "restoranrclub@gmail.com",
+    "niche": "eventi",
+    "city": "Jagodina"
+  },
+  {
+    "name": "Stomatološka klinika Osmeh",
+    "url": "https://osmeh.rs",
+    "domain": "osmeh.rs",
+    "email": "osmeh@sfp.rs",
+    "niche": "klinike",
+    "city": "Pančevo"
+  },
+  {
+    "name": "Biodent Pančevo",
+    "url": "https://biodent.rs",
+    "domain": "biodent.rs",
+    "email": "biodentpa013@gmail.com",
+    "niche": "klinike",
+    "city": "Pančevo"
+  },
+  {
+    "name": "Urološki centar Beograd",
+    "url": "https://uroloskicentarbeograd.com",
+    "domain": "uroloskicentarbeograd.com",
+    "email": "info@ucbeograd.com",
+    "niche": "klinike",
+    "city": "Novi Beograd"
+  },
+  {
+    "name": "Urološka ordinacija Durmitorska",
+    "url": "https://urologbeograd.rs",
+    "domain": "urologbeograd.rs",
+    "email": "durmitorska.urologija@gmail.com",
+    "niche": "klinike",
+    "city": "Beograd"
+  },
+  {
+    "name": "Urološka ordinacija UROAS",
+    "url": "https://uroas.rs",
+    "domain": "uroas.rs",
+    "email": "uroasurologija@gmail.com",
+    "niche": "klinike",
+    "city": "Beograd"
+  },
+  {
+    "name": "Atlas Klinika",
+    "url": "https://atlasklinika.com",
+    "domain": "atlasklinika.com",
+    "email": "office@atlasklinika.rs",
+    "niche": "klinike",
+    "city": "Beograd"
+  },
+  {
+    "name": "International Orthopedics Trifunović",
+    "url": "https://trifunovic-ortopedija.rs",
+    "domain": "trifunovic-ortopedija.rs",
+    "email": "office@trifunovic-ortopedija.rs",
+    "niche": "klinike",
+    "city": "Beograd"
+  },
+  {
+    "name": "Endopraxis Beograd",
+    "url": "https://endopraxis.rs",
+    "domain": "endopraxis.rs",
+    "email": "endopraxis.rs@gmail.com",
+    "niche": "klinike",
+    "city": "Beograd"
+  },
+  {
+    "name": "Ordinacija Dr Žutić",
+    "url": "https://drzutic.com",
+    "domain": "drzutic.com",
+    "email": "kontakt@drzutic.com",
+    "niche": "klinike",
+    "city": "Novi Beograd"
+  },
+  {
+    "name": "Stomatološka poliklinika Prof. Džolev",
+    "url": "https://dzolev.com",
+    "domain": "dzolev.com",
+    "email": "poliklinika.dzolev@gmail.com",
+    "niche": "klinike",
+    "city": "Novi Sad"
+  },
+  {
+    "name": "Love House Event Hall",
+    "url": "https://lovehouse.rs",
+    "domain": "lovehouse.rs",
+    "email": "info@lovehouse.rs",
+    "niche": "eventi",
+    "city": "Zvezdara Beograd"
+  },
+  {
+    "name": "Restoran Zavičaj Zvezdara",
+    "url": "https://restoranzavicaj.rs",
+    "domain": "restoranzavicaj.rs",
+    "email": "info@zavicaj.rs",
+    "niche": "eventi",
+    "city": "Zvezdara Beograd"
+  },
+  {
+    "name": "Poliklinika Hematologika",
+    "url": "https://hematologika.rs",
+    "domain": "hematologika.rs",
+    "email": "poliklinika.hematologika@gmail.com",
+    "niche": "klinike",
+    "city": "Zemun"
+  },
+  {
+    "name": "Median Ordinacija",
+    "url": "https://median.org.rs",
+    "domain": "median.org.rs",
+    "email": "ordinacijamedian@gmail.com",
+    "niche": "klinike",
+    "city": "Beograd"
+  },
+  {
+    "name": "Dr Milan Popović Psihijatrija",
+    "url": "https://epsihijatar.net",
+    "domain": "epsihijatar.net",
+    "email": "info@epsihijatar.net",
+    "niche": "klinike",
+    "city": "Zvezdara Beograd"
+  },
+  {
+    "name": "Ordinacija Prof. Dr Pejović",
+    "url": "https://ordinacijapejovic.rs",
+    "domain": "ordinacijapejovic.rs",
+    "email": "kontakt@ordinacijapejovic.rs",
+    "niche": "klinike",
+    "city": "Beograd"
+  },
+  {
+    "name": "Stomatološka ordinacija Vuković",
+    "url": "https://ordinacijavukovic.rs",
+    "domain": "ordinacijavukovic.rs",
+    "email": "ordinacijavukovic@gmail.com",
+    "niche": "klinike",
+    "city": "Voždovac Beograd"
+  },
+  {
+    "name": "Stomatološka ordinacija Cvejanović",
+    "url": "https://cvejanovic.rs",
+    "domain": "cvejanovic.rs",
+    "email": "scvejanovic@gmail.com",
+    "niche": "klinike",
+    "city": "Voždovac Beograd"
+  },
+  {
+    "name": "Dream Dent Voždovac",
+    "url": "https://dreamdent.rs",
+    "domain": "dreamdent.rs",
+    "email": "dreamdentstom@gmail.com",
+    "niche": "klinike",
+    "city": "Voždovac Beograd"
+  },
+  {
+    "name": "Stomatološka ordinacija Zimonjić",
+    "url": "https://zimonjic.rs",
+    "domain": "zimonjic.rs",
+    "email": "zimonjic.dr@gmail.com",
+    "niche": "klinike",
+    "city": "Vračar Beograd"
+  },
+  {
+    "name": "Incisivus Vračar",
+    "url": "https://incisivus.rs",
+    "domain": "incisivus.rs",
+    "email": "incisivus.stom@gmail.com",
+    "niche": "klinike",
+    "city": "Vračar Beograd"
+  },
+  {
+    "name": "Dijamant Dent",
+    "url": "https://dijamantdent.com",
+    "domain": "dijamantdent.com",
+    "email": "dijamantdent@gmail.com",
+    "niche": "klinike",
+    "city": "Vračar Beograd"
+  },
+  {
+    "name": "Ordinacija Dr Neda Nikolić",
+    "url": "https://nedanikolic.rs",
+    "domain": "nedanikolic.rs",
+    "email": "drneda.nikolic@gmail.com",
+    "niche": "klinike",
+    "city": "Zvezdara Beograd"
+  },
+  {
+    "name": "Dr Jelena Vukobratović",
+    "url": "https://vukobratovic.rs",
+    "domain": "vukobratovic.rs",
+    "email": "drjelenavukobratovic@gmail.com",
+    "niche": "klinike",
+    "city": "Zvezdara Beograd"
+  },
+  {
+    "name": "Restoran Savski Kutak",
+    "url": "https://savskikutak.rs",
+    "domain": "savskikutak.rs",
+    "email": "office@savskikutak.rs",
+    "niche": "eventi",
+    "city": "Obrenovac"
+  },
+  {
+    "name": "Restoran NN Mitrović",
+    "url": "https://nnmitrovic.rs",
+    "domain": "nnmitrovic.rs",
+    "email": "nnmitrovic2016@gmail.com",
+    "niche": "eventi",
+    "city": "Mladenovac"
+  },
+  {
+    "name": "Svečana sala Tron",
+    "url": "https://tron-mladenovac.rs",
+    "domain": "tron-mladenovac.rs",
+    "email": "marijanatrifunovic86@gmail.com",
+    "niche": "eventi",
+    "city": "Mladenovac"
+  },
+  {
+    "name": "Poliklinika Parović",
+    "url": "https://ordinacijaparovic.rs",
+    "domain": "ordinacijaparovic.rs",
+    "email": "kontakt@ordinacijaparovic.rs",
+    "niche": "klinike",
+    "city": "Pančevo"
+  },
+  {
+    "name": "Poliklinika MD dr Milutinović",
+    "url": "https://mdclinic.rs",
+    "domain": "mdclinic.rs",
+    "email": "mdclinic@eunet.rs",
+    "niche": "klinike",
+    "city": "Pančevo"
+  },
+  {
+    "name": "Stomatološka ordinacija Dr Sonja Ćuk Mušicki",
+    "url": "https://drsonja.rs",
+    "domain": "drsonja.rs",
+    "email": "ordinacija@drsonja.rs",
+    "niche": "klinike",
+    "city": "Novi Sad"
+  },
+  {
+    "name": "City Dental Centar Novi Sad",
+    "url": "https://citydental.rs",
+    "domain": "citydental.rs",
+    "email": "dr.gordana.sekulic@gmail.com",
+    "niche": "klinike",
+    "city": "Novi Sad"
+  },
+  {
+    "name": "Dr Kalem Stomatolog",
+    "url": "https://drkalem.rs",
+    "domain": "drkalem.rs",
+    "email": "ordinacija@drkalem.rs",
+    "niche": "klinike",
+    "city": "Novi Sad"
+  },
+  {
+    "name": "Ordinacija Dr Tatjana Petričević",
+    "url": "https://stomatologpetricevic.com",
+    "domain": "stomatologpetricevic.com",
+    "email": "ordinacija.drpetricevic@gmail.com",
+    "niche": "klinike",
+    "city": "Novi Sad"
+  }
+]
